@@ -13,7 +13,7 @@
  *
  * If the command had only one word, then the second word is <null>.
  * 
- * @author  Michael Kölling and David J. Barnes
+ * @author  Michael asdadKölling and David J. Barnes
  * @version 7.1
  */
 
