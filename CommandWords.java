@@ -15,7 +15,8 @@ public class CommandWords
     private static final String[] validCommands = {
         "go", "quit", "help"
     };
-
+    
+    //testing commit comment
     /**
      * Constructor - initialise the command words.
      */
