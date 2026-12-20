@@ -21,7 +21,7 @@ public class Command
 {
     private String commandWord;
     private String secondWord;
-
+    //conflict 2
     /**
      * Create a command object. First and second word must be supplied, but
      * either one (or both) can be null.
